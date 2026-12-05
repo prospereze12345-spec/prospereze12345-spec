@@ -1,4 +1,4 @@
-# Hi, I'm Prosper Ezeh 👋
+# Hi, I'm Prosper Ezeh 
 
 ### Software Engineer | Backend & Full-Stack Development
 
@@ -6,10 +6,10 @@ I build and deploy software products, with a focus on backend engineering, API d
 
 My work involves turning product requirements into working applications — from designing backend services and integrating APIs to building user interfaces, handling asynchronous workflows, testing, and deployment.
 
-- 📍 Based in Lagos, Nigeria
-- 🎓 Physics undergraduate at the University of Lagos
-- 💻 Focused on Python backend engineering and full-stack development
-- 🚀 Interested in scalable backend systems, software architecture, cloud infrastructure, and developer tools
+-  Based in Lagos, Nigeria
+-  Physics undergraduate at the University of Lagos
+-  Focused on Python backend engineering and full-stack development
+-  Interested in scalable backend systems, software architecture, cloud infrastructure, and developer tools
 
 ---
 
@@ -131,4 +131,4 @@ I enjoy building practical software, understanding how systems work under the ho
 
 ---
 
-**Let's connect and build useful software.
+Let's connect and build useful software.
