@@ -123,12 +123,20 @@ A Django-based application built around learning, writing, and document-related 
 
 ---
 
-## Currently Growing
+## Engineering Development Priorities
 
-I am continuously improving my knowledge of data structures and algorithms, system design, software architecture, backend performance, and cloud infrastructure.
+I am strengthening the engineering evidence behind my projects through focused, measurable work:
 
-I enjoy building practical software, understanding how systems work under the hood, and improving the engineering quality of the products I develop.
+1. **Data Structures & Algorithms:** Build consistent problem-solving ability through regular practice, clear explanations, and analysis of time and space complexity.
+2. **System Design:** Deepen my ability to explain application architecture, scalability, concurrency, queues, background jobs, retries, and failure handling.
+3. **Testing:** Expand automated test coverage around critical backend APIs, permissions, asynchronous workflows, and frontend user journeys.
+4. **Open Source:** Contribute meaningful fixes or features to established projects, participate in code review, and collaborate through well-documented pull requests.
+5. **Technical Evidence:** Document project architecture, provide reproducible API examples, add product screenshots, and explain engineering trade-offs with measurable results.
+
+I use INRASTUDIO and Eduprompt as practical systems for applying these concepts, not just as portfolio demonstrations.
 
 ---
+
+I enjoy building practical software, understanding how systems work under the hood, and improving the engineering quality of the products I develop.
 
 Let's connect and build useful software.
